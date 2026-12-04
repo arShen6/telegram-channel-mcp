@@ -1,0 +1,48 @@
+{
+  "name": "telegram-channel-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server & CLI for public Telegram channel scraping & native ?q= keyword alerts (no login, no phone bans, zero proxies) — extracts $Tickers, EVM/Solana contracts, views/hr velocity & cross-run delta via Apify.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "telegram-channel-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "telegram",
+    "telegram-scraper",
+    "telegram-mcp",
+    "crypto",
+    "web3",
+    "osint",
+    "apify",
+    "claude",
+    "cursor",
+    "n8n"
+  ],
+  "author": "Vayne Shen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arShen6/telegram-channel-mcp.git"
+  },
+  "homepage": "https://github.com/arShen6/telegram-channel-mcp#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  }
+}
